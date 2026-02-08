@@ -35,9 +35,7 @@ form .btn-enviar {
 }
 
 form .btn-enviar input {
-    width: 155px;
-    height: 55px;
-    padding: 0;
+    width: 120px;
     background-color: #8a35c8;
     color: #fff;
     font-weight: 700;

@@ -1,61 +1,97 @@
-/* footer {
-    padding: 40px 4%;
-    box-shadow: 0 0 40px 10px #ffffff1d;
-} */
-
-footer {
-    padding: 80px 4%;
-    background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(0, 0, 0, 0.2));
-    border-radius: 20px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); /* Sombra mais suave e realista */
-    transition: all 0.3s ease-in-out;
+.footer {
+  padding: 80px 4%;
+  background-color: #0f0f1a;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
 }
 
-footer:hover {
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5); /* Efeito ao passar o mouse */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
 }
 
+/* LOGO + TEXTO */
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
 
-footer .flex {
-    display: flex;
+.footer-brand img {
+  width: 70px;
+}
+
+.footer-brand p {
+  color: #bbb;
+  font-size: 14px;
+}
+
+/* REDES SOCIAIS */
+.footer-social {
+  display: flex;
+  gap: 18px;
+}
+
+.footer-social a {
+  width: 45px;
+  height: 45px;
+  background: rgba(138,53,200,0.15);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  background: #8a35c8;
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(138,53,200,0.6);
+}
+
+/* CONTATOS */
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #ddd;
+  font-size: 15px;
+}
+
+.footer-contact i {
+  color: #8a35c8;
+  margin-right: 8px;
+}
+
+/* COPYRIGHT */
+.footer-copy {
+  margin-top: 40px;
+  text-align: center;
+  border-top: 1px solid rgba(138,53,200,0.3);
+  padding-top: 15px;
+  color: #aaa;
+  font-size: 14px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .footer-container {
     flex-direction: column;
-    justify-content: center;
     text-align: center;
-    gap: 40px;
-}
+  }
 
-footer .line-footer {
-    padding: 20px 0;
-    text-align: center;
-}
-
-footer .line-contatos {
-    display: flex;
-    justify-content: center;
+  .footer-contact {
     align-items: center;
-    padding: 40px 0;
-    gap: 30px;
-}
+  }
 
-.logo_faby_footer img {
-    width: 60px;
-}
-
-footer .line-contatos p i {
-    color: #8a35c8;
-    font-size: 22px;
-}
-
-footer .line-contatos p, a {
-    text-decoration: none;
-    color: #fff;  
-}
-
-.footer-bottom {
-    margin-top: 30px;
-    padding-top: 10px;
-    font-size: 14px;
-    color: rgba(255, 255, 255, 0.7);
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-    text-align: center;
+  .footer-brand img {
+    width: 50px;
+    margin: 0 auto;
+  }
 }

@@ -1,12 +1,3 @@
-#particles-js {
-    position: absolute; /* Posicionamento absoluto para cobrir toda a seção */
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 0; /* Baixa z-index para ficar atrás do conteúdo */
-}
-
 section.topo-do-site {
     padding: 40px 4%;
 }
@@ -34,26 +25,30 @@ section.topo-do-site .flex {
     color: #dcdcdc; 
 }
 
-.logo-tech {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    font-size: 20px;
-    color: #8a35c8;
-    margin-bottom: 30px;
+.typing-container {
+  margin-top: 20px;
 }
 
-.logo-tech img,
-.logo-tech i {
-    width: 30px; /* Ajuste o tamanho conforme necessário */
-    height: 30px; /* Ajuste o tamanho conforme necessário */
-     /* Para criar um círculo em torno dos ícones */
-    padding: 5px; /* Espaçamento interno da borda */border: 2px solid #8a35c8; /* Cor da borda roxa */
-    border-radius: 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+/* texto com gradiente */
+#typing {
+  font-size: 1.5rem;
+  font-weight: 500;
+  background: linear-gradient(90deg, #8a35c8, #5a35c8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
 
+/* cursor */
+#typing::after {
+  content: "|";
+  margin-left: 5px;
+  color: #8a35c8;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
 }
 
 .container-foto .img-topo-site img {
@@ -61,8 +56,6 @@ section.topo-do-site .flex {
     width: 450px;
     animation: flutuar 2s ease-in-out infinite alternate;
 }
-
-
 
 @keyframes flutuar {
     0% {
@@ -74,3 +67,51 @@ section.topo-do-site .flex {
     }
 }
 
+@media (max-width: 1020px) {
+    .topo-do-site .flex{
+        flex-direction: column-reverse;
+    }
+    
+    .topo-do-site h1, .topo-do-site h2 {
+        text-align: center;
+    }
+
+    h2.titulo {
+        font-size: 34px;
+        line-height: 40px;
+    }
+
+    section.topo-do-site .flex {
+        gap: 40px;
+    }
+
+    section.topo-do-site {
+        padding: 20px 8%;
+    }
+
+    .topo-do-site h1 {
+        font-size: 32px;
+    }
+
+    .topo-do-site h2 {
+        font-size: 1.2rem;
+    }
+
+    .logo-tech {
+        justify-content: center;
+        font-size: 20px;
+    }
+
+    .topo-do-site .img-topo-site img {
+        width: 100%;
+    }
+
+    .curriculo-contato {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 5px;
+    }
+}   
+ 
+ 

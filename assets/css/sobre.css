@@ -1,45 +1,116 @@
 section.sobre {
-    padding: 80px 4%;
+  padding: 80px 4%;
 }
 
-section.sobre .flex {
-    align-items: center;
-    gap: 60px;
+.sobre .titulo span {
+  color: #8a35c8;
 }
 
-.sobre .txt-sobre {
-    color: #fff;
+.sobre-container {
+  align-items: center;
+  gap: 60px;
 }
 
-.sobre .txt-sobre h2 {
-    font-size: 40px;
-    line-height: 40px;
-    margin-bottom: 30px;
+.img-sobre img {
+  width: 350px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px #8a35c855;
 }
 
-.sobre .txt-sobre h2 span {
-    color: #8a35c8;
+.txt-sobre {
+  color: #fff;
 }
 
-.sobre .txt-sobre p {
-    margin: 20px 0;
-    text-align: justify;
+.txt-sobre p {
+  margin: 15px 0;
+  line-height: 1.6;
+  text-align: justify;
 }
 
-.img-sobre img{
-    width: 400px;
-    border-radius: 10%;
+.skills-list {
+  margin-top: 30px;
+}
+
+.skills-title {
+  color: #8a35c8;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  gap: 20px;
+}
+
+.skill-item {
+  background: linear-gradient(180deg, #140018, #0b0010);
+  border-radius: 15px;
+  padding: 15px 10px;
+  text-align: center;
+  box-shadow: 0 0 12px #8a35c833;
+  transition: .3s;
+}
+
+.skill-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px #8a35c866;
+}
+
+.skill-item i {
+  font-size: 26px;
+  color: #8a35c8;
+  margin-bottom: 6px;
+}
+
+.skill-item span {
+  display: block;
+  font-size: 13px;
+  color: #ddd;
+}
+
+.btn-social {
+  margin-top: 35px;
 }
 
 .btn-social button {
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    border: none;
-    background-color: #8a35c8;
-    font-size: 22px;
-    cursor: pointer;
-    margin: 0 5px;
-    transition: .2s;
-    color: #fff;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(138,53,200,0.15);
+  font-size: 22px;
+  cursor: pointer;
+  margin: 0 5px;
+  transition: .3s;
+  color: #fff;
+}
+
+.btn-social button:hover {
+  transform: scale(1.1);
+}
+
+@media (max-width: 1020px) {
+  .sobre-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .img-sobre img {
+    display: none;
+  }
+
+  .txt-sobre p {
+    margin: 0;
+  }
+
+  .skills-cards {
+    justify-content: center;
+  }
+
+  .skill-card {
+    width: 100%;
+    max-width: 280px;
+  }
 }

@@ -1,0 +1,130 @@
+body.light {
+    background-color: #fff;
+    color: #000;
+}
+
+body.light header {
+    background-color: #fff;
+}
+
+body.light .logo_faby img, body.light .footer-brand img {
+    filter: drop-shadow(2px 2px 2px rgba(0,0,0,0.5));
+}
+
+body.light h1,
+body.light h2 {
+    color: #000;
+}
+
+body.light p,
+body.light a {
+    color: #333;
+}
+
+body.light .btn-entra-contato button{
+    color: #8a35c8;
+}
+
+body.light .menu-mobile {
+    background-color: #fff;
+}
+
+body.light .menu-mobile nav ul li a {
+    color: #333;
+}
+
+body.light .overlay-menu {
+    background-color: #ffffffdf;
+}
+
+body.light .skill-item {
+  background: #fff;              
+  border: 1px solid #8a35c8;       
+}
+
+body.light .skill-item span {
+  color: #333;                
+}
+
+body.light .skill-item i {
+  color: #8a35c8;               
+}
+
+body.light .skills-title {
+  color: #8a35c8;
+}
+
+body.light .btn-social button, body.light .footer-social a {
+  background: rgba(138,53,200,0.15);
+  color: #8a35c8;
+}
+
+body.light section.portfolio {
+  background-color: #f5f5fa;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+body.light .project-card {
+  background: transparent;                  
+  border: 1px solid #8a35c8;        
+}
+
+body.light .project-content {
+  color: #333;
+}
+
+body.light .project-content p {
+  color: #333;
+}
+
+body.light .project-tech span {
+  background-color: #eee;      
+  color: #8a35c8;
+}
+
+body.light .project-links a {
+  color: #8a35c8;
+}
+
+body.light .project-links a:hover {
+  color: #2a0a3d;
+}
+
+body.light form input,
+body.light form textarea {
+  background-color: #fff;      
+  color: #333;                 
+  border: 1px solid #8a35c8;      
+}
+
+body.light form input:focus,
+body.light form textarea:focus {
+  box-shadow: 0 0 0 2px #8a35c833;
+}
+
+body.light form .btn-enviar input {
+  background-color: #8a35c8;
+  color: #fff;
+}
+
+body.light footer {
+  background-color: #f5f5fa;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+body.light .footer-brand p {
+  color: #333;
+}
+
+body.light .footer-contact {
+  color: #333;
+}
+
+body.light .footer-contact i {
+  color: #8a35c8;
+}
+
+
+

@@ -1,62 +1,121 @@
-/* section.portfolio {
-    padding: 80px 4%;
-    box-shadow: 0 0 40px 10px #ffffff1d;
-} */
-
 section.portfolio {
-    padding: 80px 4%;
-    background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(0, 0, 0, 0.2));
-    border-radius: 20px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); /* Sombra mais suave e realista */
-    transition: all 0.3s ease-in-out;
+  padding: 80px 4%;
+  background-color: #0f0f1a;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
 }
 
-section.portfolio:hover {
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5); /* Efeito ao passar o mouse */
-}
-
+/* container */
 section.portfolio .flex {
     display: flex;
     flex-wrap: wrap; 
     justify-content: space-around;
     margin-top: 60px;
-    gap: 30px;
-    
+    gap: 50px;
 }
 
-.img-port {
+/* card */
+.project-card {
     width: 360px;
-    height: 460px;
-    background-size: cover;
-    background-position: 100% 0%;
-    transition: 8s;
-    cursor: pointer;
-    border-radius: 40px;
-    position: relative;
+    background: linear-gradient(180deg, #140018, #0b0010);
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 0 20px #8a35c833;
+    transition: transform .3s;
 }
 
-.img-port:hover {
-    background-position: 100% 100%;
+.project-card:hover {
+    transform: scale(1.03);
 }
 
-.overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
+/* imagem */
+.project-image {
     width: 100%;
-    height: 100%;
-    background-color: #000000b8;
-    border-radius: 40px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 24px;
-    font-weight: 600;
-    color: #fff;
-    opacity: 0;
-    transition: .5s;
+    height: 200px;
+    background-size: cover;
+    background-position: top;
 }
 
-.overlay:hover {
-    opacity: 1;
+/* conteúdo */
+.project-content {
+    padding: 20px;
+    color: #fff;
 }
+
+/* título */
+.project-content h3 {
+    color: #8a35c8;
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+/* descrição */
+.project-content p {
+    font-size: 14px;
+    color: #ddd;
+    margin-bottom: 15px;
+}
+
+/* tecnologias */
+.project-tech {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.project-tech span {
+    background-color: #2a0a3d;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: #d7a9ff;
+}
+
+/* links */
+.project-links {
+    display: flex;
+    gap: 15px;
+}
+
+.project-links a {
+    color: #8a35c8;
+    font-size: 20px;
+    transition: .3s;
+}
+
+.project-links a:hover {
+    color: #c77dff;
+}
+
+@media (max-width: 768px) {
+
+  section.portfolio {
+    padding: 60px 5%;
+  }
+
+  section.portfolio .flex {
+    justify-content: center;   /* CENTRALIZA */
+    gap: 30px;                 /* diminui espaço entre cards */
+  }
+
+  .project-card {
+    width: 100%;
+    max-width: 320px;          /* DIMINUI tamanho no mobile */
+    margin: 0 auto;            /* garante centralização */
+  }
+
+  .project-image {
+    height: 180px;             /* imagem um pouco menor */
+  }
+
+  .project-content h3 {
+    font-size: 20px;
+  }
+
+  .project-content p {
+    font-size: 13px;
+  }
+}
+

@@ -15,11 +15,15 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
     <!-- FIM BOOTSTRAP ICONS -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css ">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
     <link rel="shortcut icon" href="./assets/images/logo.png" type="image/x-icon" />
 
     <link rel="stylesheet" href="./assets/css/style.css">
 
     <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="./assets/js/dark-light.js" defer></script>
+    <script src="./assets/js/efeito-digitacao.js" defer></script>
     <script src="./assets/js/menu.js" defer></script>
     <script src="./assets/js/certificados.js" defer></script>
     <script src="./assets/js/animar.js" defer></script>
@@ -29,7 +33,6 @@
 </head>
 
 <body>
-
     <header>
         <div class="interface">
             <div class="logo_faby">
@@ -39,23 +42,23 @@
             <nav class="menu-desktop">
                 <ul>
                     <li><a href="#inicio">Início</a></li>
-                    <li><a href="#certificados">Certificados</a></li>
                     <li><a href="#sobre">Sobre</a></li>
                     <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
                 </ul>
             </nav>
 
-            <div class="btn-contato">
-                <a href="#contato">
-                    <button>Contato</button>
-                </a>
-            </div><!--btn-contato-->
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="fa-solid fa-sun"></i>
+            </div>
+
 
             <div class="btn-abrir-menu" id="btn-menu">
                 <i class="bi bi-list"></i>
             </div>
 
             <div class="menu-mobile" id="menu-mobile">
+
                 <div class="btn-fechar">
                     <i class="bi bi-x-lg"></i>
                 </div>
@@ -63,383 +66,331 @@
                 <nav>
                     <ul>
                         <li><a href="#inicio">Início</a></li>
-                        <li><a href="#certificados">Certificados</a></li>
                         <li><a href="#sobre">Sobre</a></li>
                         <li><a href="#projetos">Projetos</a></li>
                         <li><a href="#contato">Contato</a></li>
                     </ul>
                 </nav>
-
             </div><!--menu-mobile-->
             <div class="overlay-menu" id="overlay-menu"></div>
         </div><!--interface-->
     </header>
 
     <main>
+        <div id="particles-js"></div>
         <section class="topo-do-site" id="inicio">
-
-            <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-            <div id="particles-js"></div>
-
             <div class="interface">
                 <div class="flex">
                     <div class="txt-topo-site">
                         <h1>Olá! Eu sou a Fabyola Campos<span>.</span></h1>
-                        <h2>Desenvolvedora Front-end</h2>
-
-                        <div class="logo-tech">
-                            <i class="fa-brands fa-html5"></i>
-                            <i class="fa-brands fa-css3-alt"></i>
-                            <i class="fa-brands fa-square-js"></i>
-                            <i class="fa-brands fa-react"></i>
-                            <!-- <img src="./assets/images/ts.png" alt="TS"> -->
-                            <i class="fa-brands fa-java"></i>
-                            <i class="fa-solid fa-leaf"></i>
-                            <img src="./assets/images/mysql.png" alt="mysql">
-                            <i class="fa-brands fa-php"></i>
-                            <img src="./assets/images/codeigniter.png" alt="codeigniter">
-                            <i class="fa-brands fa-git-alt"></i>
-                            <!-- <i class="fa-brands fa-node-js"></i> -->
-                            <i class="fa-brands fa-bootstrap"></i>
-                            <img src="./assets/images/c.png" alt="C++">
-
-                        </div>
-
+                        <h2 class="typing-container">
+                            <span id="typing"></span>
+                        </h2>
                         <div class="curriculo-contato">
                             <div class="btn-curriculo">
                                 <a href="./assets/Curriculo.pdf" download="./assets/Curriculo.pdf" target="_blank">
                                     <button>Currículo</button>
                                 </a>
                             </div>
-
                             <div class="btn-entra-contato">
                                 <a class="btn-entra-contato" href="#contato">
-                                    <button>Entre em contato</button>
+                                    <button>Contato</button>
                                 </a>
                             </div>
                         </div>
-
                     </div><!--txt-topo-site-->
-
                     <div class="container-foto">
                         <div class="img-topo-site">
                             <img src="./assets/images/foto1.png" alt="foto do portfólio de Fabyola" />
                         </div><!-- </div> img-topo-site -->
                     </div>
-
-
                 </div><!--flex-->
             </div><!--interface-->
         </section><!--topo-do-site-->
 
-        <section class="certificados" id="certificados">
-            <div class="interface">
-                <h2 class="titulo">MEUS <span>CERTIFICADOS.</span></h2>
-                <div class="flex">
-                    <div class="certificados-box ativo">
-                        <i class="fa-brands fa-java"></i>
-                        <h3>Desenvolvedor Web Java</h3>
-                        <a href="./assets/certificados/desenvolvedorWebJava.pdf" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box ativo">
-                        <i class="fa-brands fa-react"></i>
-                        <h3>Desenvolvedor Full Stack Jr</h3>
-                        <a href="./assets/certificados/Fabyola da Silva Campos maisprati.pdf" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box ativo">
-                        <i class="fa-brands fa-html5"></i>
-                        <h3>Programa OnTechTáOn</h3>
-                        <a href="./assets/certificados/oTechTaOn.pdf" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-react"></i>
-                        <h3>Front-end em React</h3>
-                        <a href="./assets/certificados/frontReact.pdf" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-html5"></i>
-                        <h3>Onboarding dev</h3>
-                        <a href="./assets/certificados/onboarding.pdf" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-react"></i>
-                        <h3>NLW Expert React</h3>
-                        <a href="./assets/certificados/Nlw expert trilha de react.pdf" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-java"></i>
-                        <h3>Curso de Java</h3>
-                        <a href="./assets/certificados/Curso de Java.pdf" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-react"></i>
-                        <h3>Imersão Front-End</h3>
-                        <a href="./assets/certificados/Imersão Front-End.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-html5"></i>
-                        <h3>Dev em Dobro</h3>
-                        <a href="./assets/certificados/Semana do 0 a programador.pdf" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-js"></i>
-                        <h3>Intensivão Javascript</h3>
-                        <a href="./assets/certificados/Intensivão Javascript.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-python"></i>
-                        <h3>Jornada de Python</h3>
-                        <a href="./assets/certificados/Jornada python.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-java"></i>
-                        <h3>Java JRE e JDK</h3>
-                        <a href="./assets/certificados/Java jre jdk.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-js"></i>
-                        <h3>chrome DevTools</h3>
-                        <a href="./assets/certificados/chrome devtools.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-css3-alt"></i>
-                        <h3>Flexbox</h3>
-                        <a href="./assets/certificados/flexbox.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-js"></i>
-                        <h3>Js na Web</h3>
-                        <a href="./assets/certificados/js na web.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-git-alt"></i>
-                        <h3>Git e Github</h3>
-                        <a href="./assets/certificados/git e github.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-js"></i>
-                        <h3>Lógica de Programação I</h3>
-                        <a href="./assets/certificados/Lógica de programação 1.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-js"></i>
-                        <h3>Lógica de Programação II</h3>
-                        <a href="./assets/certificados/Lógica de programação 2.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-html5"></i>
-                        <h3>Front-End: Projeto de Conclusão</h3>
-                        <a href="./assets/certificados/Front-End.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-html5"></i>
-                        <h3>HTML5 E CSS3 parte I</h3>
-                        <a href="./assets/certificados/HTML e CSS 1.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-html5"></i>
-                        <h3>HTML5 E CSS3 parte II</h3>
-                        <a href="./assets/certificados/HTML e CSS 2.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-html5"></i>
-                        <h3>HTML5 E CSS3 parte III</h3>
-                        <a href="./assets/certificados/HTML e CSS 3.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-html5"></i>
-                        <h3>HTML5 E CSS3 parte IV</h3>
-                        <a href="./assets/certificados/HTML e CSS 4.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-html5"></i>
-                        <h3>HTTP</h3>
-                        <a href="./assets/certificados/HTTP.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-js"></i>
-                        <h3>Javascript: Programando na linguagem da Web</h3>
-                        <a href="./assets/certificados/Javascript.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-js"></i>
-                        <h3>Jogos Clássicos I</h3>
-                        <a href="./assets/certificados/jogos clássicos 1.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                    <div class="certificados-box">
-                        <i class="fa-brands fa-js"></i>
-                        <h3>Jogos Clássicos II</h3>
-                        <a href="./assets/certificados/jogos clássicos 2.PDF" target="_blank">
-                            <button class="btnCertificado">Certificado</button>
-                        </a>
-                    </div><!--especialidades-box-->
-
-                </div><!--flex-->
-                <button class="btn-mostrar-certificados">Mostrar mais</button>
-            </div><!--interface-->
-        </section><!--especiliadades-->
-
         <section class="sobre" id="sobre">
             <div class="interface">
-                <div class="flex">
+                <h2 class="titulo">SOBRE <span>MIM</span></h2>
+                <div class="flex sobre-container">
                     <div class="img-sobre">
-                        <img src="./assets/images/foto.png" alt="">
-                    </div><!--img-sobre-->
-
+                        <img src="./assets/images/foto.png" alt="Foto Fabyola">
+                    </div>
                     <div class="txt-sobre">
-                        <h2>QUEM SOU <span>EU?</span></h2>
-                        <p>Sou dedicada e esforçada, sempre em busca de crescimento. Apaixonada pela tecnologia, busco
-                            constantemente evoluir e me aprimorar. Adoro viver novas experiências e
-                            encaro cada desafio como uma oportunidade de aprendizado.</p>
-                        <p>Acredito que o conhecimento é a chave para o sucesso, e estou comprometida em cultivar meu
-                            potencial ao máximo. Vou além, abraçando cada oportunidade para expandir meus horizontes.
-                            Estou pronta para os desafios que a tecnologia e a vida me reservam, sempre em busca de
-                            superar expectativas e alcançar novos patamares.</p>
+                        <p>
+                            Graduada em Análise e Desenvolvimento de Sistemas pelo IFNMG, experiência na criação de
+                            interfaces componentizadas, uso de props e estado, e consumo de APIs REST com fetch e axios.
+                            Atuação em projetos práticos com HTML, CSS JavaScript e React.js, versionamento com
+                            Git/GitHub e desenvolvimento de layouts responsivos.
+                        </p>
+                        <div class="skills-list">
+                            <h3 class="skills-title">Tecnologias</h3>
 
+                            <div class="skills-grid">
+                                <div class="skill-item"><i class="fa-brands fa-html5"></i><span>HTML</span></div>
+                                <div class="skill-item"><i class="fa-brands fa-css3-alt"></i><span>CSS</span></div>
+                                <div class="skill-item"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+                                <div class="skill-item"><i class="fa-brands fa-node-js"></i><span>Node.js</span>
+                                </div>
+                                <div class="skill-item"><i class="fa-brands fa-react"></i><span>React</span></div>
+                                <div class="skill-item"><i class="fa-solid fa-gear"></i><span>API REST</span></div>
+                                <div class="skill-item"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+                                <div class="skill-item"><i class="fa-solid fa-globe"></i><span>HTTP</span></div>
+                                <div class="skill-item"><i class="fa-brands fa-bootstrap"></i><span>Bootstrap</span>
+                                </div>
+                                <div class="skill-item"><i class="fa-brands fa-java"></i><span>Java</span></div>
+                                <div class="skill-item"><i class="fa-solid fa-leaf"></i><span>Spring</span></div>
+                                <div class="skill-item"><i class="fa-brands fa-php"></i><span>PHP</span></div>
+                                <div class="skill-item"><i
+                                        class="devicon-codeigniter-plain"></i><span>CodeIgniter</span>
+                                </div>
+                                <div class="skill-item"><i class="devicon-cplusplus-plain"></i><span>C++</span></div>
+                                <div class="skill-item"><i class="devicon-mysql-plain"></i><span>MySQL</span></div>
+                                <div class="skill-item"><i class="devicon-postgresql-plain"></i><span>PostgreSQL</span>
+                                </div>
+                                <div class="skill-item"><i class="fa-solid fa-leaf"></i><span>MongoDB</span></div>
+                            </div>
+                        </div>
                         <div class="btn-social">
-                            <a href="https://www.linkedin.com/in/fabyola-campos" target="_blank"><button><i
-                                        class="bi bi-linkedin"></i></button></a>
-                            <a href="https://github.com/fabyolafc/fabyolafc" target="_blank"><button><i
-                                        class="bi bi-github"></i></button></a>
-                            <a href="https://www.instagram.com/fabyolacampos/" target="_blank"><button><i
-                                        class="bi bi-instagram"></i></button></a>
-                        </div><!--btn-social-->
-                    </div><!--txt-sobre-->
-                </div><!--flex-->
-            </div><!--interface-->
-        </section><!--sobre-->
+                            <a href="https://www.linkedin.com/in/fabyola-campos" target="_blank">
+                                <button><i class="bi bi-linkedin"></i></button>
+                            </a>
+                            <a href="https://github.com/fabyolafc/fabyolafc" target="_blank">
+                                <button><i class="bi bi-github"></i></button>
+                            </a>
+                            <a href="https://www.instagram.com/fabyolacampos/" target="_blank">
+                                <button><i class="bi bi-instagram"></i></button>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <section class="portfolio" id="projetos">
             <div class="interface">
                 <h2 class="titulo">MEU <span>PORTFÓLIO.</span></h2>
                 <div class="flex">
-                    <div class="img-port" style="background-image: url(./assets/images/nikel.jpg);">
-                        <a href="https://faby-nikel.netlify.app/" target="_blank">
-                            <div class="overlay">🔗Nikel</div>
-                        </a>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background-image: url(./assets/images/fabyNotes.png);"></div>
+                        <div class="project-content">
+                            <h3>FabyNotes</h3>
+                            <p>Aplicação frontend desenvolvida em React.js com foco em organização de anotações.
+                                Implementação de componentes reutilizáveis, gerenciamento de estado e interface
+                                responsiva com TailwindCSS.</p>
+                            <div class="project-tech">
+                                <span>ReactJS</span><span>TypeScript</span><span>TailwindCSS</span><span>Web
+                                    Storage</span><span>Web Speech</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://faby-notes.vercel.app/" target="_blank"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                <a href="https://github.com/fabyolafc/nlw-expert-notes" target="_blank"><i
+                                        class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="img-port" style="background-image: url(./assets/images/igvale.png);">
-                        <a href="https://igvale.com.br" target="_blank">
-                            <div class="overlay">🔗IGVALE</div>
-                        </a>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background-image: url(./assets/images/devTasks.png);"></div>
+                        <div class="project-content">
+                            <h3>DevTasks</h3>
+                            <p>Aplicação web de lista de tarefas, com integração entre frontend e backend, seguindo boas
+                                práticas de desenvolvimento, arquitetura MVC e consumo de API REST com fetch.</p>
+                            <div class="project-tech">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>Express</span><span>SQLite</span><span>Sequelize</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://dev-taskss.vercel.app/" target="_blank"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                <a href="https://github.com/fabyolafc/dev-tasks" target="_blank"><i
+                                        class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="img-port" style="background-image: url(./assets/images/fabyblog.jpeg);">
-                        <a href="https://fabyblog.netlify.app" target="_blank">
-                            <div class="overlay">🔗FABY BLOG</div>
-                        </a>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background-image: url(./assets/images/chatDocs.png);"></div>
+                        <div class="project-content">
+                            <h3>ChatDocs</h3>
+                            <p>Aplicação web de edição colaborativa de documentos em tempo real, permitindo criar,
+                                editar e gerenciar arquivos simultaneamente com atualização instantânea via WebSocket
+                                (Socket.IO).</p>
+                            <div class="project-tech">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Socket.IO</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://chat-docss.onrender.com/" target="_blank"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                <a href="https://github.com/fabyolafc/chat-docs" target="_blank"><i
+                                        class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="img-port" style="background-image: url(./assets/images/techtuais.jpg);">
-                        <a href="https://techtuais.netlify.app" target="_blank">
-                            <div class="overlay">🔗TECHTUAIS</div>
-                        </a>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background-image: url(./assets/images/fabyBlog.png);"></div>
+                        <div class="project-content">
+                            <h3>FabyBlog</h3>
+                            <p>Blog pessoal desenvolvido durante o bootcamp da Generation, permitindo publicação de
+                                posts e criação de temas personalizados para organização dos conteúdos.</p>
+                            <div class="project-tech">
+                                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Bootstrap</span><span>Java</span><span>Spring</span><span>MySQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://fabyblog.netlify.app" target="_blank"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                <a href="https://github.com/fabyolafc/blog-react" target="_blank"><i
+                                        class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="img-port" style="background-image: url(./assets/images/sustenta.jpg);">
-                        <a href="https://sustentamais.netlify.app" target="_blank">
-                            <div class="overlay">🔗SUSTENTA+</div>
-                        </a>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background-image: url(./assets/images/sustentaMais.png);">
+                        </div>
+                        <div class="project-content">
+                            <h3>Sustenta+</h3>
+                            <p>Projeto baseado na ODS 11 da ONU, com o objetivo de tornar as cidades inclusivas,
+                                seguras, resilientes e sustentáveis.</p>
+                            <div class="project-tech">
+                                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Bootstrap</span><span>Java</span><span>Spring</span><span>MySQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://sustentamais.netlify.app" target="_blank"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                <a href="https://github.com/SustentaMais" target="_blank"><i
+                                        class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="img-port" style="background-image: url(./assets/images/notes.jpg);">
-                        <a href="https://faby-notes.vercel.app/" target="_blank">
-                            <div class="overlay">🔗Notes</div>
-                        </a>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background-image: url(./assets/images/nikel.png);"></div>
+                        <div class="project-content">
+                            <h3>Nikel</h3>
+                            <p>Aplicação web que ajuda no gerenciamento financeiro pessoal, permitindo controlar
+                                receitas, despesas e investimentos de forma prática e organizada.</p>
+                            <div class="project-tech">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://faby-nikel.netlify.app" target="_blank"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                <a href="https://github.com/fabyolafc/nikel" target="_blank"><i
+                                        class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="img-port" style="background-image: url(./assets/images/projeto-gta.png);">
-                        <a href="https://projeto-gta.netlify.app" target="_blank">
-                            <div class="overlay">🔗GTA</div>
-                        </a>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background-image: url(./assets/images/rickMorty.png);"></div>
+                        <div class="project-content">
+                            <h3>Rick and Morty</h3>
+                            <p>Aplicação frontend desenvolvida para consumo de API pública de Rick and Morty utilizando
+                                Axios. Criação de interface dinâmica para exibição de dados e layout responsivo.</p>
+                            <div class="project-tech">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://rick-mortyy.netlify.app" target="_blank"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                <a href="https://github.com/fabyolafc/rick_morty" target="_blank"><i
+                                        class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="img-port" style="background-image: url(./assets/images/projeto-x-men.png);">
-                        <a href="https://projeto-xmen.netlify.app" target="_blank">
-                            <div class="overlay">🔗X-MEN</div>
-                        </a>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background-image: url(./assets/images/spotify.png);"></div>
+                        <div class="project-content">
+                            <h3>Spotify</h3>
+                            <p>Projeto desenvolvido durante a Imersão Front-End da Alura, com o objetivo de recriar a
+                                interface do Spotify.</p>
+                            <div class="project-tech">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://projeto-spotifyy.netlify.app" target="_blank"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                <a href="https://github.com/fabyolafc/Spotify" target="_blank"><i
+                                        class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="img-port" style="background-image: url(./assets/images/projeto-one-piece.png);">
-                        <a href="https://one-piece-projeto.netlify.app" target="_blank">
-                            <div class="overlay">🔗ONE PIECE</div>
-                        </a>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background-image: url(./assets/images/techTuais.png);"></div>
+                        <div class="project-content">
+                            <h3>Techtuais</h3>
+                            <p>Projeto em grupo para conectar empresas a profissionais de tecnologia, aplicando
+                                desenvolvimento web, colaboração em equipe e gestão de tarefas.</p>
+                            <div class="project-tech">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://techtuais.netlify.app" target="_blank"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="img-port" style="background-image: url(./assets/images/spotify.png);">
-                        <a href="https://projeto-spotifyy.netlify.app" target="_blank">
-                            <div class="overlay">🔗SPOTIFY</div>
-                        </a>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background-image: url(./assets/images/gta.png);"></div>
+                        <div class="project-content">
+                            <h3>GTA</h3>
+                            <p>Projeto desenvolvido para praticar fundamentos de web e lógica de programação, usando
+                                HTML, CSS e JavaScript com manipulação do DOM e eventos.</p>
+                            <div class="project-tech">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://projeto-gta.netlify.app/" target="_blank"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                <a href="https://github.com/fabyolafc/Projeto-GTA" target="_blank"><i
+                                        class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
                     </div>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background-image: url(./assets/images/projeto-x-men.png);">
+                        </div>
+                        <div class="project-content">
+                            <h3>X-men</h3>
+                            <p>Aplicação interativa para praticar desenvolvimento web com HTML, CSS e JavaScript,
+                                reforçando DOM, lógica e responsividade.</p>
+                            <div class="project-tech">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://projeto-xmen.netlify.app/" target="_blank"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                <a href="https://github.com/fabyolafc/Projeto-X-Men" target="_blank"><i
+                                        class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background-image: url(./assets/images/onePiece.png);"></div>
+                        <div class="project-content">
+                            <h3>One Piece</h3>
+                            <p>Projeto front-end do intensivo Do Zero ao Código, aplicando HTML, CSS e JavaScript para
+                                interatividade, DOM, eventos e responsividade.</p>
+                            <div class="project-tech">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://one-piece-projeto.netlify.app/" target="_blank"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                <a href="https://github.com/fabyolafc/One-piece" target="_blank"><i
+                                        class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
                 </div><!--flex-->
             </div><!--interface-->
         </section><!--portfolio-->
@@ -463,36 +414,41 @@
 
     </main>
 
-    <footer>
+    <footer class="footer">
         <div class="interface">
-            <div class="line-footer">
-                <div class="flex">
-                    <div class="logo_faby_footer">
-                        <img src="./assets/images/logo2.png" alt="Logo">
-                    </div>
-                    <div class="btn-social">
-                        <a href="https://www.linkedin.com/in/fabyola-campos" target="_blank"><button><i
-                                    class="bi bi-linkedin"></i></button></a>
-                        <a href="https://github.com/fabyolafc/fabyolafc" target="_blank"><button><i
-                                    class="bi bi-github"></i></button></a>
-                        <a href="https://www.instagram.com/fabyolacampos/" target="_blank"><button><i
-                                    class="bi bi-instagram"></i></button></a>
-                    </div><!--btn-social-->
+            <div class="footer-container">
+
+                <div class="footer-brand">
+                    <img src="./assets/images/logo2.png" alt="Logo Fabyola">
+                    <p>Desenvolvedora Front-end</p>
                 </div>
-            </div><!--line-footer-->
 
-            <div class="line-contatos">
-                <p><i class="fa-solid fa-phone"></i> (33) 98875-3282</p>
-                <p><i class="bi bi-envelope-fill"></i> <a href="mailto:fabyolacampos20@gmail.com">fabyolacampos20@gmail.com</a></p>
-            </div><!--line-footer-->
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/fabyola-campos" target="_blank">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/fabyolafc/fabyolafc" target="_blank">
+                        <i class="bi bi-github"></i>
+                    </a>
+                    <a href="https://www.instagram.com/fabyolacampos/" target="_blank">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                </div>
 
-            <div class="footer-bottom">
-                <p>&copy; 2024 Fabyola Campos. Todos os direitos reservados.</p>
-            </div><!--footer-bottom-->
+                <div class="footer-contact">
+                    <span><i class="fa-solid fa-phone"></i> (33) 98875-3282</span>
+                    <span><i class="bi bi-envelope-fill"></i> fabyolacampos.dev@gmail.com</span>
+                </div>
 
-        </div><!--interface-->
+            </div>
+
+            <div class="footer-copy">
+                <p>© 2026 Fabyola Campos. Todos os direitos reservados</p>
+            </div>
+        </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
 </body>
 
 </html>
