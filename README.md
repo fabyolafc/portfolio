@@ -45,30 +45,6 @@ Este site foi feito sem frameworks, apenas com:
 - **JavaScript** puro (`IntersectionObserver`, `localStorage`)
 - Fontes **Inter**, **Space Grotesk** e **JetBrains Mono** (Google Fonts)
 
-## 📁 Estrutura
-
-```
-portfolio/
-├── README.md
-├── index.html
-└── assets/
-    ├── css/style.css
-    ├── js/main.js
-    ├── images/
-    └── Curriculo.pdf
-```
-
-## 💻 Como rodar localmente
-
-Não há dependências nem etapa de build.
-
-```bash
-git clone https://github.com/fabyolafc/portfolio.git
-cd portfolio
-```
-
-Depois, é só abrir o `index.html` no navegador (ou usar uma extensão como o Live Server do VS Code).
-
 ## 📬 Contato
 
 - **LinkedIn:** [/in/fabyola-campos](https://www.linkedin.com/in/fabyola-campos)
