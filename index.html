@@ -1,531 +1,599 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-br" data-theme="light">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- GOOGLE FONTS -->
+    <title>Fabyola Campos — Desenvolvedora Front-end & Full Stack</title>
+    <meta name="description"
+        content="Portfólio de Fabyola Campos, desenvolvedora Front-end e Full Stack. React, TypeScript, Node.js e PostgreSQL.">
+    <meta name="theme-color" content="#f6f6fb">
+
+    <meta property="og:title" content="Fabyola Campos — Desenvolvedora Front-end & Full Stack">
+    <meta property="og:description" content="Interfaces bem construídas com React, TypeScript e Node.js.">
+    <meta property="og:image" content="./assets/images/foto-hero.jpg">
+
+    <script>
+        document.documentElement.classList.add('js');
+        try {
+            var saved = localStorage.getItem('theme');
+            if (saved) document.documentElement.setAttribute('data-theme', saved);
+        } catch (e) { }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
         rel="stylesheet">
-    <!-- FIM GOOGLE FONTES -->
-    <!-- BOOTSTRAP ICONS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-    <!-- FIM BOOTSTRAP ICONS -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css ">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 
     <link rel="shortcut icon" href="./assets/images/logo.png" type="image/x-icon" />
-
     <link rel="stylesheet" href="./assets/css/style.css">
 
-    <script src="https://unpkg.com/scrollreveal"></script>
-    <script src="./assets/js/dark-light.js" defer></script>
-    <script src="./assets/js/efeito-digitacao.js" defer></script>
-    <script src="./assets/js/menu.js" defer></script>
-    <script src="./assets/js/certificados.js" defer></script>
-    <script src="./assets/js/animar.js" defer></script>
-    <script src="./assets/js/conexoes.js" defer></script>
-
-    <title>Fabyola Campos</title>
+    <script src="./assets/js/main.js" defer></script>
 </head>
 
 <body>
-    <header>
-        <div class="interface">
-            <div class="logo_faby">
-                <img src="./assets/images/logo2.png" alt="Logo">
-            </div>
 
-            <nav class="menu-desktop">
-                <ul>
-                    <li><a href="#inicio">Início</a></li>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#projetos">Projetos</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
+    <!-- ================= HEADER ================= -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#inicio" class="wordmark" aria-label="Fabyola Campos — início">
+                Fabyola <em>Campos</em>
+            </a>
+
+            <nav class="nav" id="nav" aria-label="Navegação principal">
+                <a href="#sobre" class="nav-link">Sobre</a>
+                <a href="#solucoes" class="nav-link">Soluções</a>
+                <a href="#stack" class="nav-link">Stack</a>
+                <a href="#contato" class="nav-link">Contato</a>
+                <a href="https://fabyblog.netlify.app" target="_blank" rel="noopener" class="nav-link">Blog ↗</a>
+                <a href="./assets/Curriculo.pdf" download class="nav-link nav-cv">Currículo ↓</a>
             </nav>
 
-            <div class="theme-toggle" id="theme-toggle">
-                <i class="fa-solid fa-sun"></i>
+            <div class="header-actions">
+                <button class="theme-btn" id="theme-toggle" aria-label="Alternar tema claro/escuro">
+                    <span class="theme-dot"></span>
+                    <span class="theme-label" data-light="Noite" data-dark="Dia"></span>
+                </button>
+                <button class="menu-btn" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false"
+                    aria-controls="nav">Menu</button>
             </div>
-
-
-            <div class="btn-abrir-menu" id="btn-menu">
-                <i class="bi bi-list"></i>
-            </div>
-
-            <div class="menu-mobile" id="menu-mobile">
-
-                <div class="btn-fechar">
-                    <i class="bi bi-x-lg"></i>
-                </div>
-
-                <nav>
-                    <ul>
-                        <li><a href="#inicio">Início</a></li>
-                        <li><a href="#sobre">Sobre</a></li>
-                        <li><a href="#projetos">Projetos</a></li>
-                        <li><a href="#contato">Contato</a></li>
-                    </ul>
-                </nav>
-            </div><!--menu-mobile-->
-            <div class="overlay-menu" id="overlay-menu"></div>
-        </div><!--interface-->
+        </div>
     </header>
 
     <main>
-        <div id="particles-js"></div>
-        <section class="topo-do-site" id="inicio">
-            <div class="interface">
-                <div class="flex">
-                    <div class="txt-topo-site">
-                        <h1>Olá! Eu sou a Fabyola Campos<span>.</span></h1>
-                        <h2 class="typing-container">
-                            <span id="typing"></span>
-                        </h2>
-                        <div class="curriculo-contato">
-                            <div class="btn-curriculo">
-                                <a href="./assets/Curriculo.pdf" download="./assets/Curriculo.pdf" target="_blank">
-                                    <button>Currículo</button>
-                                </a>
-                            </div>
-                            <div class="btn-entra-contato">
-                                <a class="btn-entra-contato" href="#contato">
-                                    <button>Contato</button>
-                                </a>
+        <!-- ================= HERO ================= -->
+        <section class="hero" id="inicio">
+            <div class="container">
+                <div class="hero-meta reveal">
+                    <span>Portfólio</span>
+                    <span class="hero-status"><i></i> Aberta a novas oportunidades</span>
+                    <span>Edição <span id="year-top">2026</span></span>
+                </div>
+
+                <div class="hero-grid">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            <span class="line reveal">Desenvolvedora</span>
+                            <span class="line reveal"><em>Front-end</em> &amp;</span>
+                            <span class="line reveal">Full Stack.</span>
+                        </h1>
+
+                        <div class="hero-lead reveal">
+                            <p>
+                                Sou <strong>Fabyola Campos</strong>, tecnóloga em Análise e Desenvolvimento de Sistemas
+                                pelo IFNMG, pós-graduanda em Desenvolvimento Web e estudante de Ciência de Dados.
+                                Construo interfaces modernas com React e TypeScript — e as APIs que dão vida a elas,
+                                com Node.js e bancos SQL.
+                            </p>
+                            <div class="hero-actions">
+                                <a href="#solucoes" class="link-arrow">Ver soluções <span>→</span></a>
+                                <a href="./assets/Curriculo.pdf" download class="link-arrow muted">Baixar currículo
+                                    <span>↓</span></a>
                             </div>
                         </div>
-                    </div><!--txt-topo-site-->
-                    <div class="container-foto">
-                        <div class="img-topo-site">
-                            <img src="./assets/images/foto1.png" alt="foto do portfólio de Fabyola" />
-                        </div><!-- </div> img-topo-site -->
                     </div>
-                </div><!--flex-->
-            </div><!--interface-->
-        </section><!--topo-do-site-->
 
-        <section class="sobre" id="sobre">
-            <div class="interface">
-                <h2 class="titulo">SOBRE <span>MIM.</span></h2>
-                <div class="flex sobre-container">
-                    <div class="img-sobre">
-                        <img src="./assets/images/foto2.png" alt="Foto Fabyola">
-                    </div>
-                    <div class="txt-sobre">
-                        <p>
-                            Desenvolvedora Frontend formada em Análise e Desenvolvimento de Sistemas pelo IFNMG, com
-                            experiência na construção de interfaces modernas e responsivas utilizando React.js,
-                            TypeScript, HTML, CSS e JavaScript. Atuação com componentização, gerenciamento de estado,
-                            uso de props, Styled Components e Context API, além de consumo de APIs REST (fetch, axios) e
-                            integração com backend. Conhecimento em desenvolvimento backend com Node.js, Express e
-                            Prisma, além de experiência com bancos de dados relacionais (PostgreSQL, MySQL) e não
-                            relacional (MongoDB). Vivência com versionamento Git/GitHub, arquitetura MVC e aplicação de
-                            boas práticas de desenvolvimento.
-                        </p>
-                        <div class="skills-list">
-                            <h3 class="skills-title">Tecnologias</h3>
+                    <figure class="hero-figure reveal">
+                        <div class="img-wrap">
+                            <img src="./assets/images/fotoPerfil.jpeg" alt="Retrato de Fabyola Campos">
+                        </div>
+                        <figcaption>
+                            <span>Fabyola Campos</span>
+                            <em>Desenvolvedora de software</em>
+                        </figcaption>
+                    </figure>
+                </div>
 
-                            <div class="skills-grid">
-                                <div class="skill-item"><i class="fa-brands fa-react"></i><span>React</span></div>
-                                <div class="skill-item"> <i class="devicon-typescript-plain"></i> <span>TypeScript</span> </div>
-                                <div class="skill-item"><i class="fa-brands fa-node-js"></i><span>Node.js</span>
-                                </div>
-                                <div class="skill-item"><i class="fa-solid fa-gear"></i><span>API REST</span></div>
-                                <div class="skill-item"><i class="fa-brands fa-html5"></i><span>HTML</span></div>
-                                <div class="skill-item"><i class="fa-brands fa-css3-alt"></i><span>CSS</span></div>
-                                <div class="skill-item"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
-                                <div class="skill-item"> <i class="devicon-express-original"></i> <span>Express</span> </div>
-                                <div class="skill-item"> <i class="devicon-prisma-original"></i> <span>Prisma</span> </div>
-                                <div class="skill-item"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
-                                <div class="skill-item"><i class="fa-solid fa-globe"></i><span>HTTP</span></div>
-                                <div class="skill-item"> <i class="devicon-tailwindcss-plain"></i> <span>TailwindCSS</span></div>
-                                <div class="skill-item"><i class="fa-brands fa-bootstrap"></i><span>Bootstrap</span>
-                                </div>
-                                <div class="skill-item"><i class="fa-brands fa-java"></i><span>Java</span></div>
-                                <div class="skill-item"><i class="fa-solid fa-leaf"></i><span>Spring</span></div>
-                                <div class="skill-item"><i class="fa-brands fa-php"></i><span>PHP</span></div>
-                                <div class="skill-item"><i class="devicon-codeigniter-plain"></i><span>CodeIgniter</span>
-                                </div>
-                                <div class="skill-item"><i class="devicon-cplusplus-plain"></i><span>C++</span></div>
-                                <div class="skill-item"><i class="devicon-mysql-plain"></i><span>MySQL</span></div>
-                                <div class="skill-item"><i class="devicon-postgresql-plain"></i><span>PostgreSQL</span>
-                                </div>
-                                <div class="skill-item"><i class="fa-solid fa-leaf"></i><span>MongoDB</span></div>
+                <ul class="hero-social reveal" aria-label="Redes sociais">
+                    <li>
+                        <a href="https://www.linkedin.com/in/fabyola-campos" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                            <span class="social-text"><span class="social-name">LinkedIn</span><span class="social-handle">/in/fabyola-campos</span></span>
+                            <span class="social-arrow">↗</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/fabyolafc" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .32.21.7.82.58A12 12 0 0 0 12 .3"/></svg>
+                            <span class="social-text"><span class="social-name">GitHub</span><span class="social-handle">@fabyolafc</span></span>
+                            <span class="social-arrow">↗</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://fabyblog.netlify.app" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+                            <span class="social-text"><span class="social-name">Blog</span><span class="social-handle">fabyblog.netlify.app</span></span>
+                            <span class="social-arrow">↗</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ================= SOBRE ================= -->
+        <section class="section" id="sobre">
+            <div class="container split">
+                <header class="split-label reveal">
+                    <span class="num">01</span>
+                    <h2 class="label">Sobre</h2>
+                </header>
+
+                <div class="split-body">
+                    <p class="lead reveal">
+                        Acredito que um bom software é aquele que parece <em>simples</em> para quem usa — e é
+                        <em>bem cuidado</em> por dentro.
+                    </p>
+
+                    <div class="about-grid">
+                        <figure class="about-figure reveal">
+                            <div class="img-wrap">
+                                <img src="./assets/images/foto-sobre.jpeg"
+                                    alt="Foto de Fabyola trabalhando no computador." loading="lazy">
                             </div>
-                        </div>
-                        <div class="btn-social">
-                            <a href="https://www.linkedin.com/in/fabyola-campos" target="_blank">
-                                <button><i class="bi bi-linkedin"></i></button>
-                            </a>
-                            <a href="https://github.com/fabyolafc/fabyolafc" target="_blank">
-                                <button><i class="bi bi-github"></i></button>
-                            </a>
-                            <a href="https://www.instagram.com/fabyolacampos/" target="_blank">
-                                <button><i class="bi bi-instagram"></i></button>
-                            </a>
-                        </div>
+                        </figure>
 
+                        <div class="about-text reveal">
+                            <p class="dropcap">
+                                Sou desenvolvedora Front-End e gosto de transformar ideias em interfaces modernas, responsivas e agradáveis de usar. Formada em Análise e Desenvolvimento de Sistemas pelo IFNMG, trabalho principalmente com React.js e TypeScript, sempre buscando código limpo, componentes reutilizáveis e uma boa experiência para quem está do outro lado da tela.
+                            </p>
+                            <p>
+                                Acredito em aprendizado contínuo. Hoje sou pós-graduanda em Desenvolvimento Web pelo IFSULDEMINAS, estudante de Ciência de Dados pela UNOPAR e faço especialização em Inteligência Artificial para Desenvolvedores na Programadores do Amanhã. Meu objetivo é unir front-end, dados e IA para criar produtos que façam diferença na vida das pessoas.
+                            </p>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="portfolio" id="projetos">
-            <div class="interface">
-                <h2 class="titulo">MEU <span>PORTFÓLIO.</span></h2>
-                <div class="flex">
+        <!-- ================= SOLUÇÕES ================= -->
+        <section class="section" id="solucoes">
+            <div class="container split">
+                <header class="split-label reveal">
+                    <span class="num">02</span>
+                    <h2 class="label">Soluções</h2>
+                </header>
 
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url(./assets/images/fabyNotes.png);"></div>
-                        <div class="project-content">
-                            <h3>FabyNotes</h3>
-                            <p>Aplicação frontend desenvolvida em React.js com foco em organização de anotações.
-                                Implementação de componentes reutilizáveis, gerenciamento de estado e interface
-                                responsiva com TailwindCSS.</p>
-                            <div class="project-tech">
-                                <span>React.js</span><span>TypeScript</span><span>TailwindCSS</span><span>Web
-                                    Storage</span><span>Web Speech</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://faby-notes.vercel.app/" target="_blank"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                <a href="https://github.com/fabyolafc/nlw-expert-notes" target="_blank"><i
-                                        class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url(./assets/images/studyTrack.png);"></div>
-                        <div class="project-content">
-                            <h3>StudyTrack</h3>
-                            <p>Aplicação fullstack desenvolvida para organização de estudos, permitindo criação de
-                                metas, registro de sessões com horas estudadas e acompanhamento de progresso por meio de
-                                gráficos dinâmicos.</p>
-                            <div class="project-tech">
-                                <span>React.js</span><span>TypeScript</span><span>CSS</span><span>Recharts</span><span>Node.js</span><span>Express</span><span>Prisma</span><span>PostgreSQL</span><span>JWT</span><span>MVC</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://study-trackk.vercel.app/" target="_blank"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                <a href="https://github.com/fabyolafc/StudyTrack" target="_blank"><i
-                                        class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url(./assets/images/devTasks.png);"></div>
-                        <div class="project-content">
-                            <h3>DevTasks</h3>
-                            <p>Aplicação web de lista de tarefas, com integração entre frontend e backend, seguindo boas
-                                práticas de desenvolvimento, arquitetura MVC e consumo de API REST com fetch.</p>
-                            <div class="project-tech">
-                                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>Express</span><span>SQLite</span><span>Sequelize</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://dev-taskss.vercel.app/" target="_blank"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                <a href="https://github.com/fabyolafc/dev-tasks" target="_blank"><i
-                                        class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url(./assets/images/fswDonalds.png);"></div>
-                        <div class="project-content">
-                            <h3>FSW Donalds</h3>
-                            <p>Sistema de autoatendimento para restaurantes desenvolvido com Next.js, permitindo que clientes façam pedidos de forma prática, escolham entre consumo no local ou para viagem, visualizem o cardápio e simulem pagamentos.</p>
-                            <div class="project-tech">
-                                <span>Next.js</span><span>TypeScript</span><span>TailwindCSS</span><span>Prisma</span><span>PostgreSQL</span><span>Stripe</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://fsw-donaldss.vercel.app/" target="_blank"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                <a href="https://github.com/fabyolafc/FSW-Donalds" target="_blank"><i
-                                        class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url(./assets/images/chatDocs.png);"></div>
-                        <div class="project-content">
-                            <h3>ChatDocs</h3>
-                            <p>Aplicação web de edição colaborativa de documentos em tempo real, permitindo criar,
-                                editar e gerenciar arquivos simultaneamente com atualização instantânea via WebSocket
-                                (Socket.IO).</p>
-                            <div class="project-tech">
-                                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Socket.IO</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://chat-docss.onrender.com/" target="_blank"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                <a href="https://github.com/fabyolafc/chat-docs" target="_blank"><i
-                                        class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url(./assets/images/fabyBlog.png);"></div>
-                        <div class="project-content">
-                            <h3>FabyBlog</h3>
-                            <p>Blog pessoal desenvolvido durante o bootcamp da Generation, permitindo publicação de
-                                posts e criação de temas personalizados para organização dos conteúdos.</p>
-                            <div class="project-tech">
-                                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React.js</span><span>Bootstrap</span><span>Java</span><span>Spring</span><span>MySQL</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://fabyblog.netlify.app" target="_blank"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                <a href="https://github.com/fabyolafc/blog-react" target="_blank"><i
-                                        class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url(./assets/images/sustentaMais.png);">
-                        </div>
-                        <div class="project-content">
-                            <h3>Sustenta+</h3>
-                            <p>Projeto baseado na ODS 11 da ONU, com o objetivo de tornar as cidades inclusivas,
-                                seguras, resilientes e sustentáveis.</p>
-                            <div class="project-tech">
-                                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React.js</span><span>Bootstrap</span><span>Java</span><span>Spring</span><span>MySQL</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://sustentamais.netlify.app" target="_blank"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                <a href="https://github.com/SustentaMais" target="_blank"><i
-                                        class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url(./assets/images/codeMaster.png);"></div>
-                        <div class="project-content">
-                            <h3>CodeMaster</h3>
-                            <p>O CodeMaster é uma plataforma para ensino de programação voltada a iniciantes, desenvolvida como TCC em Análise e Desenvolvimento de Sistemas no IFNMG – Campus Araçuaí. A aplicação oferece cursos de algoritmos, quizzes, atividades práticas e um compilador integrado em C++, proporcionando um aprendizado interativo e acessível.</p>
-                            <div class="project-tech">
-                                <span>PHP</span><span>CodeIgniter</span><span>phpMyAdmin</span><span>Bootstrap</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://www.linkedin.com/posts/fabyola-campos_apresento-a-voc%C3%AAs-o-codemaster-activity-7378208783811919872-QmE4?utm_source=share&utm_medium=member_desktop&rcm=ACoAADbMQz8BJ_ZQiCDavMcoNtljC3FwGodhAd0" target="_blank"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                <a href="https://github.com/fabyolafc/codeMater/" target="_blank"><i
-                                        class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url(./assets/images/devBurguer.png);"></div>
-                        <div class="project-content">
-                            <h3>Dev Burguer</h3>
-                            <p>O Dev Burguer é um cardápio digital responsivo que simula pedidos de uma hamburgueria, permitindo visualizar produtos, adicionar itens ao carrinho e calcular o valor total de forma dinâmica.</p>
-                            <div class="project-tech">
-                                <span>HTML</span><span>CSS</span><span>TailwindCSS</span><span>JavaScript</span><span>Font Awesome</span><span>Toastify.js</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://dev-burguerr.vercel.app/" target="_blank"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                <a href="https://github.com/fabyolafc/dev-burguer" target="_blank"><i
-                                        class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url(./assets/images/nikel.png);"></div>
-                        <div class="project-content">
-                            <h3>Nikel</h3>
-                            <p>Aplicação web que ajuda no gerenciamento financeiro pessoal, permitindo controlar
-                                receitas, despesas e investimentos de forma prática e organizada.</p>
-                            <div class="project-tech">
-                                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://faby-nikel.netlify.app" target="_blank"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                <a href="https://github.com/fabyolafc/nikel" target="_blank"><i
-                                        class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url(./assets/images/rickMorty.png);"></div>
-                        <div class="project-content">
-                            <h3>Rick and Morty</h3>
-                            <p>Aplicação frontend desenvolvida para consumo de API pública de Rick and Morty utilizando
-                                Axios. Criação de interface dinâmica para exibição de dados e layout responsivo.</p>
-                            <div class="project-tech">
-                                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://rick-mortyy.netlify.app" target="_blank"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                <a href="https://github.com/fabyolafc/rick_morty" target="_blank"><i
-                                        class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url(./assets/images/spotify.png);"></div>
-                        <div class="project-content">
-                            <h3>Spotify</h3>
-                            <p>Projeto desenvolvido durante a Imersão Front-End da Alura, com o objetivo de recriar a
-                                interface do Spotify.</p>
-                            <div class="project-tech">
-                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://projeto-spotifyy.netlify.app" target="_blank"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                <a href="https://github.com/fabyolafc/Spotify" target="_blank"><i
-                                        class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url(./assets/images/techTuais.png);"></div>
-                        <div class="project-content">
-                            <h3>Techtuais</h3>
-                            <p>Projeto em grupo para conectar empresas a profissionais de tecnologia, aplicando
-                                desenvolvimento web, colaboração em equipe e gestão de tarefas.</p>
-                            <div class="project-tech">
-                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://techtuais.netlify.app" target="_blank"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url(./assets/images/gta.png);"></div>
-                        <div class="project-content">
-                            <h3>GTA</h3>
-                            <p>Projeto desenvolvido para praticar fundamentos de web e lógica de programação, usando
-                                HTML, CSS e JavaScript com manipulação do DOM e eventos.</p>
-                            <div class="project-tech">
-                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://projeto-gta.netlify.app/" target="_blank"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                <a href="https://github.com/fabyolafc/Projeto-GTA" target="_blank"><i
-                                        class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url(./assets/images/projeto-x-men.png);">
-                        </div>
-                        <div class="project-content">
-                            <h3>X-men</h3>
-                            <p>Aplicação interativa para praticar desenvolvimento web com HTML, CSS e JavaScript,
-                                reforçando DOM, lógica e responsividade.</p>
-                            <div class="project-tech">
-                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://projeto-xmen.netlify.app/" target="_blank"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                <a href="https://github.com/fabyolafc/Projeto-X-Men" target="_blank"><i
-                                        class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url(./assets/images/onePiece.png);"></div>
-                        <div class="project-content">
-                            <h3>One Piece</h3>
-                            <p>Projeto front-end do intensivo Do Zero ao Código, aplicando HTML, CSS e JavaScript para
-                                interatividade, DOM, eventos e responsividade.</p>
-                            <div class="project-tech">
-                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://one-piece-projeto.netlify.app/" target="_blank"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                                <a href="https://github.com/fabyolafc/One-piece" target="_blank"><i
-                                        class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                </div><!--flex-->
-            </div><!--interface-->
-        </section><!--portfolio-->
-
-        <section class="formulario" id="contato">
-            <div class="interface">
-                <h2 class="titulo">FALA <span>COMIGO.</span></h2>
-
-                <form action="https://api.staticforms.xyz/submit" method="post">
-                    <input type="text" name="name" id="" placeholder="Seu nome completo:" required>
-                    <input type="text" name="email" id="" placeholder="Seu e-mail:" required>
-                    <input type="text" name="phone" id="" placeholder="Seu celular:">
-                    <textarea name="message" id="" placeholder="Sua mensagem:" required></textarea>
-                    <div class="btn-enviar"><input type="submit" value="ENVIAR"></div>
-
-                    <input type="hidden" name="accessKey" value="5cd467cb-bd54-450c-bcc9-c577cd063c08">
-                    <input type="hidden" name="redirectTo" value="https://fabyola.netlify.app/">
-                </form>
-            </div><!--interface-->
-        </section><!--formulario-->
-
-    </main>
-
-    <footer class="footer">
-        <div class="interface">
-            <div class="footer-container">
-
-                <div class="footer-brand">
-                    <img src="./assets/images/logo2.png" alt="Logo Fabyola">
-                    <p>Desenvolvedora Front-end</p>
+                <div class="split-body">
+                    <p class="lead reveal">
+                        Cada projeto começa com uma pergunta simples: <em>o que pode ficar mais fácil</em> para
+                        quem usa? Estas são algumas das <em>respostas</em> que construí.
+                    </p>
                 </div>
-
-                <div class="footer-social">
-                    <a href="https://www.linkedin.com/in/fabyola-campos" target="_blank">
-                        <i class="bi bi-linkedin"></i>
-                    </a>
-                    <a href="https://github.com/fabyolafc/fabyolafc" target="_blank">
-                        <i class="bi bi-github"></i>
-                    </a>
-                    <a href="https://www.instagram.com/fabyolacampos/" target="_blank">
-                        <i class="bi bi-instagram"></i>
-                    </a>
-                </div>
-
-                <div class="footer-contact">
-                    <span><i class="fa-solid fa-phone"></i> (33) 98875-3282</span>
-                    <span><i class="bi bi-envelope-fill"></i> fabyolacampos.dev@gmail.com</span>
-                </div>
-
             </div>
 
-            <div class="footer-copy">
-                <p>© 2026 Fabyola Campos. Todos os direitos reservados</p>
+            <div class="container">
+                <div class="works">
+
+                    <!-- 01 · StudyTrack -->
+                    <article class="work reveal">
+                        <a class="work-media" href="https://study-trackk.vercel.app/" target="_blank" rel="noopener">
+                            <img src="./assets/images/studyTrack.png"
+                                alt="Painel do StudyTrack com gráfico de horas planejadas e estudadas por matéria"
+                                loading="lazy">
+                        </a>
+                        <div class="work-info">
+                            <span class="work-index">01 — Produtividade nos estudos</span>
+                            <h3>StudyTrack</h3>
+                            <p class="work-tagline">Metas de estudo que deixam de ser intenção e viram progresso
+                                visível.</p>
+
+                            <dl class="work-case">
+                                <div>
+                                    <dt>O desafio</dt>
+                                    <dd>Quem estuda por conta própria costuma perder a noção de quanto já avançou em
+                                        cada matéria — e, sem essa referência, manter a constância fica difícil.</dd>
+                                </div>
+                                <div>
+                                    <dt>A solução</dt>
+                                    <dd>Cada estudante define uma meta de horas por matéria, registra suas sessões de
+                                        estudo e acompanha, em um gráfico, o planejado lado a lado com o realizado.</dd>
+                                </div>
+                            </dl>
+
+                            <ul class="work-highlights">
+                                <li>Cada sessão é vinculada a uma meta, e o progresso se atualiza a cada registro</li>
+                                <li>Contas individuais com login via JWT: cada pessoa acessa apenas os próprios dados
+                                </li>
+                                <li>API REST própria em arquitetura MVC, documentada com Swagger</li>
+                            </ul>
+
+                            <ul class="work-tech" aria-label="Tecnologias"><li>React</li><li>TypeScript</li><li>Recharts</li><li>Node.js</li><li>Express</li><li>Prisma</li><li>PostgreSQL</li></ul>
+                            <div class="work-links">
+                                <a href="https://study-trackk.vercel.app/" target="_blank" rel="noopener"
+                                    class="link-arrow">Ver aplicação <span>↗</span></a>
+                                <a href="https://github.com/fabyolafc/StudyTrack" target="_blank" rel="noopener"
+                                    class="link-arrow muted">Código <span>↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 02 · FSW Donalds -->
+                    <article class="work reveal">
+                        <a class="work-media" href="https://fsw-donaldss.vercel.app/" target="_blank" rel="noopener">
+                            <img src="./assets/images/fswDonalds.png"
+                                alt="Cardápio do FSW Donalds organizado por categorias, com combos e preços"
+                                loading="lazy">
+                        </a>
+                        <div class="work-info">
+                            <span class="work-index">02 — Autoatendimento para restaurantes</span>
+                            <h3>FSW Donalds</h3>
+                            <p class="work-tagline">Do cardápio ao pagamento, sem fila no balcão.</p>
+
+                            <dl class="work-case">
+                                <div>
+                                    <dt>O desafio</dt>
+                                    <dd>Em horários de pico, a fila no caixa atrasa os pedidos e tira a autonomia de
+                                        quem só quer escolher, pagar e esperar o lanche.</dd>
+                                </div>
+                                <div>
+                                    <dt>A solução</dt>
+                                    <dd>Um totem digital em que o cliente escolhe entre comer no local ou levar, navega
+                                        pelo cardápio por categorias, monta o carrinho e finaliza o pagamento.</dd>
+                                </div>
+                            </dl>
+
+                            <ul class="work-highlights">
+                                <li>Checkout com Stripe (modo de teste) e status do pedido atualizado automaticamente
+                                    por webhooks</li>
+                                <li>“Meus pedidos”: acompanhamento consultado pelo CPF, sem exigir cadastro</li>
+                                <li>Estrutura preparada para vários restaurantes, cada um com cardápio e URL próprios
+                                </li>
+                            </ul>
+
+                            <ul class="work-tech" aria-label="Tecnologias"><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Prisma</li><li>PostgreSQL</li><li>Stripe</li><li>Zod</li></ul>
+                            <div class="work-links">
+                                <a href="https://fsw-donaldss.vercel.app/" target="_blank" rel="noopener"
+                                    class="link-arrow">Ver aplicação <span>↗</span></a>
+                                <a href="https://github.com/fabyolafc/FSW-Donalds" target="_blank" rel="noopener"
+                                    class="link-arrow muted">Código <span>↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 03 · CodeMaster -->
+                    <article class="work reveal">
+                        <a class="work-media" href="https://codemaster.freehosting.dev/" target="_blank" rel="noopener">
+                            <img src="./assets/images/codeMaster.png"
+                                alt="Página inicial da plataforma CodeMaster com menu de cursos, atividades e materiais"
+                                loading="lazy">
+                        </a>
+                        <div class="work-info">
+                            <span class="work-index">03 — Educação em tecnologia · TCC</span>
+                            <h3>CodeMaster</h3>
+                            <p class="work-tagline">O primeiro passo na programação, com menos barreiras.</p>
+
+                            <dl class="work-case">
+                                <div>
+                                    <dt>O desafio</dt>
+                                    <dd>Durante minha trajetória na área de tecnologia, percebi a dificuldade de muitos
+                                        alunos em acompanhar os primeiros conteúdos de programação, especialmente lógica e
+                                        algoritmos, uma barreira que contribui para a evasão nos cursos. Essa percepção
+                                        motivou meu TCC, com a proposta de tornar o aprendizado mais acessível, prático e
+                                        acompanhado.</dd>
+                                </div>
+                                <div>
+                                    <dt>A solução</dt>
+                                    <dd>O CodeMaster é uma plataforma de ensino de programação que reúne conteúdos,
+                                        quizzes explicativos e atividades em C++ com correção automática, além de
+                                        ferramentas para professores gerenciarem turmas e acompanharem o desempenho dos
+                                        alunos.</dd>
+                                </div>
+                            </dl>
+
+                            <ul class="work-highlights">
+                                <li>Trilha de lógica de programação com conteúdos e materiais complementares</li>
+                                <li>Quizzes com feedback imediato, explicações e histórico de tentativas</li>
+                                <li>Atividades em C++ com execução e correção automática por casos de teste</li>
+                                <li>Painel docente para gestão de turmas, questões e acompanhamento do desempenho</li>
+                            </ul>
+
+                            <ul class="work-tech" aria-label="Tecnologias"><li>PHP</li><li>CodeIgniter 4</li><li>MySQL</li><li>Bootstrap</li><li>JavaScript</li><li>CodeMirror</li><li>Judge0</li></ul>
+                            <div class="work-links">
+                                <a href="https://codemaster.freehosting.dev/" target="_blank" rel="noopener"
+                                    class="link-arrow">Ver aplicação <span>↗</span></a>
+                                <a href="https://github.com/fabyolafc/codeMater" target="_blank" rel="noopener"
+                                    class="link-arrow muted">Código <span>↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 04 · FabyNotes -->
+                    <article class="work reveal">
+                        <a class="work-media" href="https://faby-notes.vercel.app/" target="_blank" rel="noopener">
+                            <img src="./assets/images/fabyNotes.png"
+                                alt="FabyNotes com campo de busca e cartões de notas, incluindo a opção de gravar em áudio"
+                                loading="lazy">
+                        </a>
+                        <div class="work-info">
+                            <span class="work-index">04 — Captura de ideias</span>
+                            <h3>FabyNotes</h3>
+                            <p class="work-tagline">Fale a ideia. Ela vira nota.</p>
+
+                            <dl class="work-case">
+                                <div>
+                                    <dt>O desafio</dt>
+                                    <dd>Boas ideias aparecem em momentos em que digitar não é prático — e se perdem
+                                        antes de serem anotadas.</dd>
+                                </div>
+                                <div>
+                                    <dt>A solução</dt>
+                                    <dd>Um bloco de notas que aceita texto ou voz: basta falar, e a fala é transcrita
+                                        automaticamente em português.</dd>
+                                </div>
+                            </dl>
+
+                            <ul class="work-highlights">
+                                <li>Transcrição de voz para texto com a Web Speech API, configurada para pt-BR</li>
+                                <li>Busca instantânea pelo conteúdo de todas as notas</li>
+                                <li>Notas salvas no próprio navegador: sem cadastro e sem servidor</li>
+                            </ul>
+
+                            <ul class="work-tech" aria-label="Tecnologias"><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Vite</li><li>Web Speech API</li></ul>
+                            <div class="work-links">
+                                <a href="https://faby-notes.vercel.app/" target="_blank" rel="noopener"
+                                    class="link-arrow">Ver aplicação <span>↗</span></a>
+                                <a href="https://github.com/fabyolafc/nlw-expert-notes" target="_blank" rel="noopener"
+                                    class="link-arrow muted">Código <span>↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 05 · ChatDocs -->
+                    <article class="work reveal">
+                        <a class="work-media" href="https://chat-docss.onrender.com/" target="_blank" rel="noopener">
+                            <img src="./assets/images/chatDocs.png"
+                                alt="Tela inicial do ChatDocs com a lista de documentos compartilhados"
+                                loading="lazy">
+                        </a>
+                        <div class="work-info">
+                            <span class="work-index">05 — Colaboração em tempo real</span>
+                            <h3>ChatDocs</h3>
+                            <p class="work-tagline">Um documento, várias pessoas, a mesma versão — ao mesmo tempo.</p>
+
+                            <dl class="work-case">
+                                <div>
+                                    <dt>O desafio</dt>
+                                    <dd>Trocar arquivos de texto por e-mail ou mensagem gera cópias duplicadas e a
+                                        eterna dúvida sobre qual é a versão mais recente.</dd>
+                                </div>
+                                <div>
+                                    <dt>A solução</dt>
+                                    <dd>Um editor compartilhado em que todos trabalham no mesmo documento e veem cada
+                                        alteração aparecer na hora, sem recarregar a página.</dd>
+                                </div>
+                            </dl>
+
+                            <ul class="work-highlights">
+                                <li>Sincronização instantânea via WebSocket, com cada alteração salva no MongoDB</li>
+                                <li>Lista de quem está conectado em cada documento, atualizada em tempo real</li>
+                                <li>Cadastro e login com JWT e senhas protegidas por hash com salt</li>
+                            </ul>
+
+                            <ul class="work-tech" aria-label="Tecnologias"><li>JavaScript</li><li>Node.js</li><li>Express</li><li>Socket.IO</li><li>MongoDB</li><li>JWT</li></ul>
+                            <div class="work-links">
+                                <a href="https://chat-docss.onrender.com/" target="_blank" rel="noopener"
+                                    class="link-arrow">Ver aplicação <span>↗</span></a>
+                                <a href="https://github.com/fabyolafc/chat-docs" target="_blank" rel="noopener"
+                                    class="link-arrow muted">Código <span>↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 06 · DevTasks -->
+                    <article class="work reveal">
+                        <a class="work-media" href="https://dev-taskss.vercel.app/" target="_blank" rel="noopener">
+                            <img src="./assets/images/devTasks.png"
+                                alt="DevTasks com formulário de nova tarefa, busca e filtros por status"
+                                loading="lazy">
+                        </a>
+                        <div class="work-info">
+                            <span class="work-index">06 — Gestão de tarefas</span>
+                            <h3>DevTasks</h3>
+                            <p class="work-tagline">Cada tarefa no seu estágio, do “a fazer” ao “concluída”.</p>
+
+                            <dl class="work-case">
+                                <div>
+                                    <dt>O desafio</dt>
+                                    <dd>Listas simples dizem o que precisa ser feito, mas não mostram em que ponto cada
+                                        tarefa está.</dd>
+                                </div>
+                                <div>
+                                    <dt>A solução</dt>
+                                    <dd>Um gerenciador organizado por status — a fazer, em andamento e concluída — com
+                                        busca por título e filtros para enxergar na hora o que está pendente.</dd>
+                                </div>
+                            </dl>
+
+                            <ul class="work-highlights">
+                                <li>Front-end e API publicados de forma independente, conversando via REST</li>
+                                <li>API Node.js em MVC com camada de serviços, validação de dados e Swagger</li>
+                                <li>CORS restrito ao domínio da aplicação e feedback visual a cada ação</li>
+                            </ul>
+
+                            <ul class="work-tech" aria-label="Tecnologias"><li>JavaScript</li><li>Node.js</li><li>Express</li><li>Sequelize</li><li>SQLite</li><li>Swagger</li></ul>
+                            <div class="work-links">
+                                <a href="https://dev-taskss.vercel.app/" target="_blank" rel="noopener"
+                                    class="link-arrow">Ver aplicação <span>↗</span></a>
+                                <a href="https://github.com/fabyolafc/dev-tasks" target="_blank" rel="noopener"
+                                    class="link-arrow muted">Front-end <span>↗</span></a>
+                                <a href="https://github.com/fabyolafc/api-tarefas" target="_blank" rel="noopener"
+                                    class="link-arrow muted">API <span>↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- MAIS PROJETOS -->
+                <div class="works-more reveal">
+                    <div class="works-more-text">
+                        <span class="work-index">Além destes</span>
+                        <p>Outros projetos, estudos e experimentos seguem reunidos no meu GitHub.</p>
+                    </div>
+                    <a href="https://github.com/fabyolafc?tab=repositories" target="_blank" rel="noopener" class="btn">
+                        Ver mais projetos no GitHub <span>↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= STACK ================= -->
+        <section class="section" id="stack">
+            <div class="container split">
+                <header class="split-label reveal">
+                    <span class="num">03</span>
+                    <h2 class="label">Stack</h2>
+                </header>
+
+                <div class="split-body">
+                    <p class="lead reveal">
+                        Ferramentas que uso para transformar ideias em <em>produtos</em>.
+                    </p>
+
+                    <div class="stack">
+                        <div class="stack-col reveal">
+                            <h3>Front-end</h3>
+                            <ul>
+                                <li>React</li>
+                                <li>TypeScript</li>
+                                <li>Next.js</li>
+                                <li>JavaScript</li>
+                                <li>HTML &amp; CSS</li>
+                                <li>TailwindCSS</li>
+                                <li>Styled Components</li>
+                                <li>Bootstrap</li>
+                            </ul>
+                        </div>
+                        <div class="stack-col reveal">
+                            <h3>Back-end</h3>
+                            <ul>
+                                <li>Node.js</li>
+                                <li>Express</li>
+                                <li>Prisma</li>
+                                <li>APIs REST · JWT</li>
+                                <li>Java · Spring</li>
+                                <li>PHP · CodeIgniter</li>
+                                <li>C++</li>
+                            </ul>
+                        </div>
+                        <div class="stack-col reveal">
+                            <h3>Dados &amp; prática</h3>
+                            <ul>
+                                <li>PostgreSQL</li>
+                                <li>MySQL</li>
+                                <li>MongoDB</li>
+                                <li>Git &amp; GitHub</li>
+                                <li>Arquitetura MVC</li>
+                                <li>HTTP · WebSocket</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CONTATO ================= -->
+        <section class="section contact" id="contato">
+            <div class="container">
+                <div class="contact-head reveal">
+                    <span class="num">04 — Contato</span>
+                    <h2 class="contact-title">Vamos <em>conversar</em>.</h2>
+                    <a href="mailto:fabyolacampos.dev@gmail.com" class="contact-mail">fabyolacampos.dev@gmail.com</a>
+                </div>
+
+                <div class="contact-grid">
+                    <dl class="contact-details reveal">
+                        <div>
+                            <dt>WhatsApp</dt>
+                            <dd><a href="https://wa.me/5533988753282" target="_blank" rel="noopener">(33) 98875-3282</a></dd>
+                        </div>
+                        <div>
+                            <dt>LinkedIn</dt>
+                            <dd><a href="https://www.linkedin.com/in/fabyola-campos" target="_blank" rel="noopener">/in/fabyola-campos</a></dd>
+                        </div>
+                        <div>
+                            <dt>GitHub</dt>
+                            <dd><a href="https://github.com/fabyolafc" target="_blank" rel="noopener">@fabyolafc</a></dd>
+                        </div>
+                        <div>
+                            <dt>Blog</dt>
+                            <dd><a href="https://fabyblog.netlify.app" target="_blank" rel="noopener">fabyblog.netlify.app</a></dd>
+                        </div>
+                        <div>
+                            <dt>Instagram</dt>
+                            <dd><a href="https://www.instagram.com/fabyolacampos/" target="_blank" rel="noopener">@fabyolacampos</a></dd>
+                        </div>
+                    </dl>
+
+                    <form class="form reveal" action="https://api.staticforms.xyz/submit" method="post">
+                        <p class="form-intro">Ou, se preferir, deixe uma mensagem:</p>
+                        <div class="field">
+                            <input type="text" name="name" id="f-name" placeholder=" " required autocomplete="name">
+                            <label for="f-name">Nome</label>
+                        </div>
+                        <div class="field-row">
+                            <div class="field">
+                                <input type="email" name="email" id="f-email" placeholder=" " required
+                                    autocomplete="email">
+                                <label for="f-email">E-mail</label>
+                            </div>
+                            <div class="field">
+                                <input type="tel" name="phone" id="f-phone" placeholder=" " autocomplete="tel">
+                                <label for="f-phone">Telefone (opcional)</label>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <textarea name="message" id="f-msg" rows="4" placeholder=" " required></textarea>
+                            <label for="f-msg">Mensagem</label>
+                        </div>
+
+                        <input type="hidden" name="accessKey" value="5cd467cb-bd54-450c-bcc9-c577cd063c08">
+                        <input type="hidden" name="redirectTo" value="https://fabyola.netlify.app/">
+
+                        <button type="submit" class="btn">Enviar mensagem <span>→</span></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-name">Fabyola <em>Campos</em></p>
+            <div class="footer-bottom">
+                <span>© <span id="year">2026</span> — Todos os direitos reservados</span>
+                <nav aria-label="Redes sociais">
+                    <a href="https://www.linkedin.com/in/fabyola-campos" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://github.com/fabyolafc" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://www.instagram.com/fabyolacampos/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://fabyblog.netlify.app" target="_blank" rel="noopener">Blog</a>
+                </nav>
+                <a href="#inicio">Voltar ao topo ↑</a>
             </div>
         </div>
     </footer>
-
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
 </body>
 
 </html>
