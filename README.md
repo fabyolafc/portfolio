@@ -4,6 +4,8 @@ Portfólio pessoal de **Fabyola Campos**, desenvolvedora Front-end e Full Stack.
 
 🔗 **Acesse:** [fabyola.netlify.app](https://fabyola.netlify.app/)
 
+![Prévia do portfólio](./assets/images/preview.png)
+
 ## ✨ Funcionalidades
 
 - **Tema claro/escuro** com preferência salva no navegador (`localStorage`)
