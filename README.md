@@ -29,6 +29,7 @@ Portfólio pessoal de **Fabyola Campos**, desenvolvedora Front-end e Full Stack.
 
 | Projeto | Demo | Código |
 | --- | --- | --- |
+| RoçaDireta | [Acessar](https://roca-direta.vercel.app/) | [GitHub](https://github.com/fabyolafc/RocaDireta) |
 | StudyTrack | [Acessar](https://study-trackk.vercel.app/) | [GitHub](https://github.com/fabyolafc/StudyTrack) |
 | FSW Donalds | [Acessar](https://fsw-donaldss.vercel.app/) | [GitHub](https://github.com/fabyolafc/FSW-Donalds) |
 | CodeMaster | [Acessar](https://codemaster.freehosting.dev/) | [GitHub](https://github.com/fabyolafc/codeMater) |
